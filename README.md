@@ -45,6 +45,8 @@
 </table>
 
 ## 🧭 Timeline:
+- Junior Research Engineer, [IIT (BHU), Varanasi](https://www.iitbhu.ac.in/) (Dec 2026 - Present)
+- Researcher, [CVC, Barcelona](https://www.cvc.uab.es/) (Nov 2026 - Present)
 - Young Research Fellow, [IIIT-Hyderabad](https://www.iiit.ac.in/) (Jun 2025 - Aug 2025)
 - Undergraduate ML Researcher, [Jadavpur University](https://jadavpuruniversity.in/) (Jun 2024 - May 2025)
 - ML Team Lead, [AWS Cloud Club KiiT](https://www.linkedin.com/company/aws-cloud-club-kiit/posts/?feedView=all) (Jul 2024 - May 2025)
